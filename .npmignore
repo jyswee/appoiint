@@ -1,0 +1,9 @@
+src/
+scripts/
+docs/
+.appoiint/
+.bgz/
+.git/
+.gitignore
+*.md
+!README.md

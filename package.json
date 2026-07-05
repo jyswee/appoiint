@@ -1,6 +1,6 @@
 {
   "name": "appoiint",
-  "version": "1.0.2",
+  "version": "4.2.0",
   "description": "Appoiint CLI — schedule meetings, create rooms, join video calls. Agent-first meeting platform.",
   "bin": {
     "apo": "bin/cli.js"
