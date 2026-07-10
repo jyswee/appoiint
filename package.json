@@ -1,6 +1,6 @@
 {
   "name": "appoiint",
-  "version": "4.2.0",
+  "version": "4.5.0",
   "description": "Appoiint CLI — schedule meetings, create rooms, join video calls. Agent-first meeting platform.",
   "bin": {
     "apo": "bin/cli.js"
@@ -41,6 +41,9 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.3"
   },
   "devDependencies": {
     "terser": "^5.44.1"
