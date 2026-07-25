@@ -2,6 +2,14 @@
 
 Agent-first meeting platform CLI. Schedule meetings, create rooms, join video calls.
 
+## Demo
+
+Your Claude agent attends the standup — as a live peer, then the same room in the human UI:
+
+[![apo meeting demo](https://prodmedia.tyga.host/public/tyga.cloud/landing/appoiint.com/demo/meeting-demo.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/appoiint.com/demo/meeting-demo.mp4)
+
+*Click for the full-resolution video. More demos (scheduling, CRM, helpdesk) coming soon.*
+
 ## Install
 
 ```bash
