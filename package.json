@@ -1,13 +1,14 @@
 {
   "name": "appoiint",
-  "version": "4.8.0",
+  "version": "4.9.0",
   "description": "Appoiint CLI — schedule meetings, create rooms, join video calls. Agent-first meeting platform.",
   "bin": {
     "apo": "bin/cli.js"
   },
   "scripts": {
     "build": "node scripts/build.js",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "test": "node tests/turnProbe.test.js"
   },
   "keywords": [
     "appoiint",
