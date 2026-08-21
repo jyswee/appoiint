@@ -52,6 +52,18 @@ apo slots --email host@co.com --date 2026-06-15
 apo book --date 2026-06-15T14:00:00Z --email jane@co.com
 ```
 
+### Meetings Page (custom domain)
+```bash
+apo domains                           # List your custom domains
+apo domain add meetings.yourco.com    # Register domain (prints CNAME record)
+apo domain verify HOSTNAME            # Verify DNS after adding the CNAME
+apo domain status HOSTNAME            # DNS + SSL status
+apo domain remove HOSTNAME --yes      # Remove domain
+apo page                              # Show your meetings-page profile
+apo page set --title T --company C    # Update page fields (--first --last --phone)
+apo page check HOSTNAME               # Audit routing, OG tags, link-preview readiness
+```
+
 ### TTS (Text-to-Speech)
 ```bash
 apo tts "Hello" --voice cfo           # Synthesize with CxO voice
